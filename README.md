@@ -12,7 +12,7 @@ marks the words already read; speech is recognised on the device and no audio is
 
 ## How it is built
 
-Each agent works in its own terminal tab and git worktree of the same repository (9,660 commits since September 2026,
+Each agent works in its own terminal tab and git worktree of the same repository (9,662 commits since September 2026,
 as of 2026-12-07). Shared resources (test devices, ports, signing identities) are leased to one session at a time,
 git hooks stop any process from committing with the wrong identity or dropping a neighbour's commits, and a session
 hand-off guard stops long lead sessions before repeated context compactions.
