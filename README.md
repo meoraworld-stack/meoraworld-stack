@@ -8,7 +8,7 @@ farm. The code is written by four AI agents working side by side in one codebase
 ## Shipped
 
 **[Meowgli Books: Kids Read Along](https://apps.apple.com/app/id6822866783)** (iPhone and iPad, free to download).
-More than 20 picture books for kids aged 3 to 8 in eight languages. A child reads a page out loud and the app
+More than 40 picture books for kids aged 3 to 8 in eight languages. A child reads a page out loud and the app
 marks the words already read; speech is recognised on the device and no sound is recorded.
 
 ## How it is built
@@ -19,8 +19,7 @@ at a time, and git hooks stop any process from committing with the wrong identit
 neighbour's commits. More than 9,400 commits since September 2026.
 
 Grok is the studio's independent critic: a fresh Grok session reviews plans, code and releases read-only and cannot
-write anything back. Before the tools below went public, its review found eight commands that slipped past the git
-guard and a way to hide a history rewrite from the push check. All are fixed and covered by tests.
+write anything back.
 
 ## Open source
 
